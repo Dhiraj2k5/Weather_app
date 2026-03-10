@@ -1,0 +1,39 @@
+body {
+    background-color: rgba(131, 175, 127, 0.241);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+}
+.card {
+    background-color: #af5e0d65;
+    padding: 40px;
+    border-radius: 25px;
+    width: 400px;
+}
+.search-container{
+    display: flex;
+    gap: 10px;
+}
+.card h1{
+    color: rgb(19, 12, 2);
+    font-size: 40px;
+}
+#city{
+    margin-left: 10px;
+    padding: 10px;
+}
+#search{
+    padding: 10px;
+    margin-left: 10px;
+}
+.res{
+    color: rgb(21, 14, 6);
+    font-size: 15px;
+    
+}
+#temp{
+    font-size: 25px;
+
+}
+
